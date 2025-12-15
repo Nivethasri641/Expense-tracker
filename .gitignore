@@ -1,0 +1,11 @@
+# node modules
+node_modules/
+backend-expense/node_modules/
+frontend/node_modules/
+
+# env files
+.env
+
+# build
+build/
+dist/
