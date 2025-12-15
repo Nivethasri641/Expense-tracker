@@ -1,0 +1,105 @@
+.transaction-form {
+  margin: 20px auto;
+  padding: 20px;
+  width: 380px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.transaction-form h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.transaction-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.transaction-form input,
+.transaction-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.transaction-form button {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.transaction-form button:hover {
+  background-color: #45a049;
+}
+/* Each card */
+.transaction-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 15px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.t-title {
+  font-size: 18px;
+  margin: 0;
+}
+
+.t-category {
+  font-size: 14px;
+  color: #666;
+  margin: 3px 0;
+}
+
+.t-date {
+  font-size: 13px;
+  color: gray;
+}
+
+/* Right side */
+.t-right {
+  text-align: right;
+}
+
+/* Income / Expense colors */
+.t-amount {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+}
+
+.income {
+  color: #2ecc71;
+}
+
+.expense {
+  color: #e74c3c;
+}
+
+/* Delete button */
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #e74c3c;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  color: #c0392b;
+}
+.transaction-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
